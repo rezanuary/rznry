@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: lenotes-payment-sync
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PAYMENT_PROCEED_WEBHOOK_TOKEN
+        sync: false
+      - key: PAYMENT_PROCEED_SPREADSHEET_TOKEN
+        sync: false
+      - key: PAYMENT_PROCEED_SHEET_ID
+        sync: false
+      - key: PAYMENT_PROCEED_BASE_TOKEN
+        sync: false
+      - key: LARK_APP_ID
+        sync: false
+      - key: LARK_APP_SECRET
+        sync: false
+      - key: LARK_BRAND
+        value: lark
+      - key: LARK_CLI_AS
+        value: bot
